@@ -32,5 +32,7 @@
    "purpose": "maskable"
   }
  ],
- "orientation": "portrait"
+ "orientation": "portrait",
+ "description": "UWU kart oyunu",
+ "prefer_related_applications": false
 }
