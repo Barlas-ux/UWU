@@ -1,5 +1,6 @@
 {
  "name": "UWU",
+ "version": "6",
  "short_name": "UWU",
  "lang": "tr",
  "start_url": "./index.html",
