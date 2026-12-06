@@ -1,6 +1,5 @@
 {
  "name": "UWU",
- "version": "6",
  "short_name": "UWU",
  "lang": "tr",
  "start_url": "./index.html",
@@ -33,7 +32,5 @@
    "purpose": "maskable"
   }
  ],
- "orientation": "portrait",
- "description": "UWU kart oyunu",
- "prefer_related_applications": false
+ "orientation": "portrait"
 }
